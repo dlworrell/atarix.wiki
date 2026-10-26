@@ -96,3 +96,13 @@ All twelve ATARIX-specific Project Zero issues previously filed under P0 have be
 P0 retains its cross-repository integration issue [#13](https://github.com/dlworrell/P0/issues/13) and its own purpose/foundation work [#15](https://github.com/dlworrell/P0/issues/15). ATARIX's cleanup coordination remains [#36](https://github.com/dlworrell/atarix/issues/36), with the local execution board at [#65](https://github.com/dlworrell/atarix/issues/65).
 
 <!-- pm-ownership:end -->
+
+
+<!-- verified-publisher-delivery:start -->
+## Verified delivery update — October 25, 2026
+
+- [ATARIX #63](https://github.com/dlworrell/atarix/pull/63) and [#64](https://github.com/dlworrell/atarix/pull/64) recovered the inventory and document-authority census and are merged.
+- [ATARIX #67](https://github.com/dlworrell/atarix/pull/67) merged at verified `1c3c447fb043694161c9aac1934afc3d0d645c91` after six successful hosted checks. [#76](https://github.com/dlworrell/atarix/pull/76) then added credential redaction, detailed GraphQL failures and the retained-branch compare link; its verified merge is `d77303fac019235a72dbe64799d91bee59ccb666`. All 13 focused local tests and the exact-head hosted checks passed.
+- Unattended PR creation remains blocked by the unchecked **Allow GitHub Actions to create and approve pull requests** setting. The default workflow permission is still read-only; verification rules and protections remain intact. Enabling the specific create/approve control needs explicit approval because it expands workflow permissions. A new key or another signature is not required.
+
+<!-- verified-publisher-delivery:end -->
